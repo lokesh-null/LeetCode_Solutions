@@ -587,6 +587,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 367 | [Valid Perfect Square](./0367-valid-perfect-square) | Java |
 | 371 | [Sum of Two Integers](./0371-sum-of-two-integers) | Java |
 | 415 | [Add Strings](./0415-add-strings) | Java |
+| 492 | [Construct the Rectangle](./0492-construct-the-rectangle) | Java |
 | 812 | [Largest Triangle Area](./0812-largest-triangle-area) | Java |
 | 877 | [Stone Game](./0877-stone-game) | Java |
 | 976 | [Largest Perimeter Triangle](./0976-largest-perimeter-triangle) | Java |
