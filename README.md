@@ -911,6 +911,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 3517 | [Smallest Palindromic Rearrangement I](./3517-smallest-palindromic-rearrangement-i) | Java |
 | 3612 | [Process String with Special Operations I](./3612-process-string-with-special-operations-i) | Java |
 | 3838 | [Weighted Word Mapping](./3838-weighted-word-mapping) | Java |
+| 3884 | [First Matching Character From Both Ends](./3884-first-matching-character-from-both-ends) | Java |
 
 ## String Matching
 
@@ -986,6 +987,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 2472 | [Maximum Number of Non-overlapping Palindrome Substrings](./2472-maximum-number-of-non-overlapping-palindrome-substrings) | Java |
 | 3534 | [Path Existence Queries in a Graph II](./3534-path-existence-queries-in-a-graph-ii) | Java |
 | 3867 | [Sum of GCD of Formed Pairs](./3867-sum-of-gcd-of-formed-pairs) | Java |
+| 3884 | [First Matching Character From Both Ends](./3884-first-matching-character-from-both-ends) | Java |
 
 ## Union-Find
 
