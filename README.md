@@ -69,6 +69,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 448 | [Find All Numbers Disappeared in an Array](./0448-find-all-numbers-disappeared-in-an-array) | Java |
 | 463 | [Island Perimeter](./0463-island-perimeter) | Java |
 | 485 | [Max Consecutive Ones](./0485-max-consecutive-ones) | Java |
+| 493 | [Reverse Pairs](./0493-reverse-pairs) | Java |
 | 495 | [Teemo Attacking](./0495-teemo-attacking) | Java |
 | 496 | [Next Greater Element I](./0496-next-greater-element-i) | Java |
 | 500 | [Keyboard Row](./0500-keyboard-row) | Java |
@@ -149,6 +150,12 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 301 | [Remove Invalid Parentheses](./0301-remove-invalid-parentheses) | Java |
 | 401 | [Binary Watch](./0401-binary-watch) | Java |
 
+## Binary Indexed Tree
+
+| # | Problem | Language |
+| :---: | :--- | :---: |
+| 493 | [Reverse Pairs](./0493-reverse-pairs) | Java |
+
 ## Binary Search
 
 | # | Problem | Language |
@@ -165,6 +172,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 349 | [Intersection of Two Arrays](./0349-intersection-of-two-arrays) | Java |
 | 367 | [Valid Perfect Square](./0367-valid-perfect-square) | Java |
 | 374 | [Guess Number Higher or Lower](./0374-guess-number-higher-or-lower) | Java |
+| 493 | [Reverse Pairs](./0493-reverse-pairs) | Java |
 | 744 | [Find Smallest Letter Greater Than Target](./0744-find-smallest-letter-greater-than-target) | Java |
 | 2089 | [Find Target Indices After Sorting Array](./2089-find-target-indices-after-sorting-array) | Java |
 | 2812 | [Find the Safest Path in a Grid](./2812-find-the-safest-path-in-a-grid) | Java |
@@ -341,6 +349,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 53 | [Maximum Subarray](./0053-maximum-subarray) | Java |
 | 190 | [Reverse Bits](./0190-reverse-bits) | Java |
 | 191 | [Number of 1 Bits](./0191-number-of-1-bits) | Java |
+| 493 | [Reverse Pairs](./0493-reverse-pairs) | Java |
 | 3739 | [Count Subarrays With Majority Element II](./3739-count-subarrays-with-majority-element-ii) | Java |
 
 ## Dynamic Programming
@@ -644,6 +653,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | # | Problem | Language |
 | :---: | :--- | :---: |
 | 23 | [Merge k Sorted Lists](./0023-merge-k-sorted-lists) | Java |
+| 493 | [Reverse Pairs](./0493-reverse-pairs) | Java |
 | 3739 | [Count Subarrays With Majority Element II](./3739-count-subarrays-with-majority-element-ii) | Java |
 
 ## Minimax
@@ -685,6 +695,12 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 3312 | [Sorted GCD Pair Queries](./3312-sorted-gcd-pair-queries) | Java |
 | 3658 | [GCD of Odd and Even Sums](./3658-gcd-of-odd-and-even-sums) | Java |
 | 3867 | [Sum of GCD of Formed Pairs](./3867-sum-of-gcd-of-formed-pairs) | Java |
+
+## Ordered Set
+
+| # | Problem | Language |
+| :---: | :--- | :---: |
+| 493 | [Reverse Pairs](./0493-reverse-pairs) | Java |
 
 ## Polygons
 
@@ -749,6 +765,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 
 | # | Problem | Language |
 | :---: | :--- | :---: |
+| 493 | [Reverse Pairs](./0493-reverse-pairs) | Java |
 | 3501 | [Maximize Active Section with Trade II](./3501-maximize-active-section-with-trade-ii) | Java |
 | 3525 | [Find X Value of Array II](./3525-find-x-value-of-array-ii) | Java |
 | 3739 | [Count Subarrays With Majority Element II](./3739-count-subarrays-with-majority-element-ii) | Java |
@@ -934,6 +951,12 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | # | Problem | Language |
 | :---: | :--- | :---: |
 | 23 | [Merge k Sorted Lists](./0023-merge-k-sorted-lists) | Java |
+
+## Treap
+
+| # | Problem | Language |
+| :---: | :--- | :---: |
+| 493 | [Reverse Pairs](./0493-reverse-pairs) | Java |
 
 ## Tree
 
