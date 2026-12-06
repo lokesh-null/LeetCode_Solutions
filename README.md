@@ -108,6 +108,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 1967 | [Number of Strings That Appear as Substrings in Word](./1967-number-of-strings-that-appear-as-substrings-in-word) | Java |
 | 1979 | [Find Greatest Common Divisor of Array](./1979-find-greatest-common-divisor-of-array) | Java |
 | 2089 | [Find Target Indices After Sorting Array](./2089-find-target-indices-after-sorting-array) | Java |
+| 2097 | [Valid Arrangement of Pairs](./2097-valid-arrangement-of-pairs) | Java |
 | 2267 | [Check if There Is a Valid Parentheses String Path](./2267-check-if-there-is-a-valid-parentheses-string-path) | Java |
 | 2812 | [Find the Safest Path in a Grid](./2812-find-the-safest-path-in-a-grid) | Java |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](./2897-apply-operations-on-array-to-maximize-sum-of-squares) | Java |
@@ -326,6 +327,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 226 | [Invert Binary Tree](./0226-invert-binary-tree) | Java |
 | 404 | [Sum of Left Leaves](./0404-sum-of-left-leaves) | Java |
 | 463 | [Island Perimeter](./0463-island-perimeter) | Java |
+| 2097 | [Valid Arrangement of Pairs](./2097-valid-arrangement-of-pairs) | Java |
 | 2492 | [Minimum Score of a Path Between Two Cities](./2492-minimum-score-of-a-path-between-two-cities) | Java |
 | 2685 | [Count the Number of Complete Components](./2685-count-the-number-of-complete-components) | Java |
 | 3559 | [Number of Ways to Assign Edge Weights II](./3559-number-of-ways-to-assign-edge-weights-ii) | Java |
@@ -403,6 +405,18 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 1979 | [Find Greatest Common Divisor of Array](./1979-find-greatest-common-divisor-of-array) | Java |
 | 3312 | [Sorted GCD Pair Queries](./3312-sorted-gcd-pair-queries) | Java |
 
+## Eulerian Circuit
+
+| # | Problem | Language |
+| :---: | :--- | :---: |
+| 2097 | [Valid Arrangement of Pairs](./2097-valid-arrangement-of-pairs) | Java |
+
+## Eulerian Path
+
+| # | Problem | Language |
+| :---: | :--- | :---: |
+| 2097 | [Valid Arrangement of Pairs](./2097-valid-arrangement-of-pairs) | Java |
+
 ## Game Theory
 
 | # | Problem | Language |
@@ -420,6 +434,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 
 | # | Problem | Language |
 | :---: | :--- | :---: |
+| 2097 | [Valid Arrangement of Pairs](./2097-valid-arrangement-of-pairs) | Java |
 | 2492 | [Minimum Score of a Path Between Two Cities](./2492-minimum-score-of-a-path-between-two-cities) | Java |
 | 2685 | [Count the Number of Complete Components](./2685-count-the-number-of-complete-components) | Java |
 | 3532 | [Path Existence Queries in a Graph I](./3532-path-existence-queries-in-a-graph-i) | Java |
@@ -769,6 +784,12 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 3501 | [Maximize Active Section with Trade II](./3501-maximize-active-section-with-trade-ii) | Java |
 | 3525 | [Find X Value of Array II](./3525-find-x-value-of-array-ii) | Java |
 | 3739 | [Count Subarrays With Majority Element II](./3739-count-subarrays-with-majority-element-ii) | Java |
+
+## Semi-Eulerian Graph
+
+| # | Problem | Language |
+| :---: | :--- | :---: |
+| 2097 | [Valid Arrangement of Pairs](./2097-valid-arrangement-of-pairs) | Java |
 
 ## Shortest Path
 
