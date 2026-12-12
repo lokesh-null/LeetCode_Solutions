@@ -125,6 +125,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 3620 | [Network Recovery Pathways](./3620-network-recovery-pathways) | Java |
 | 3644 | [Maximum K to Sort a Permutation](./3644-maximum-k-to-sort-a-permutation) | Java |
 | 3689 | [Maximum Total Subarray Value I](./3689-maximum-total-subarray-value-i) | Java |
+| 3732 | [Maximum Product of Three Elements After One Replacement](./3732-maximum-product-of-three-elements-after-one-replacement) | Java |
 | 3739 | [Count Subarrays With Majority Element II](./3739-count-subarrays-with-majority-element-ii) | Java |
 | 3838 | [Weighted Word Mapping](./3838-weighted-word-mapping) | Java |
 | 3867 | [Sum of GCD of Formed Pairs](./3867-sum-of-gcd-of-formed-pairs) | Java |
@@ -471,6 +472,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 3014 | [Minimum Number of Pushes to Type Word I](./3014-minimum-number-of-pushes-to-type-word-i) | Java |
 | 3534 | [Path Existence Queries in a Graph II](./3534-path-existence-queries-in-a-graph-ii) | Java |
 | 3689 | [Maximum Total Subarray Value I](./3689-maximum-total-subarray-value-i) | Java |
+| 3732 | [Maximum Product of Three Elements After One Replacement](./3732-maximum-product-of-three-elements-after-one-replacement) | Java |
 
 ## Hash Function
 
@@ -629,6 +631,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 3536 | [Maximum Product of Two Digits](./3536-maximum-product-of-two-digits) | Java |
 | 3559 | [Number of Ways to Assign Edge Weights II](./3559-number-of-ways-to-assign-edge-weights-ii) | Java |
 | 3658 | [GCD of Odd and Even Sums](./3658-gcd-of-odd-and-even-sums) | Java |
+| 3732 | [Maximum Product of Three Elements After One Replacement](./3732-maximum-product-of-three-elements-after-one-replacement) | Java |
 | 3754 | [Concatenate Non-Zero Digits and Multiply by Sum I](./3754-concatenate-non-zero-digits-and-multiply-by-sum-i) | Java |
 | 3867 | [Sum of GCD of Formed Pairs](./3867-sum-of-gcd-of-formed-pairs) | Java |
 | 3870 | [Count Commas in Range](./3870-count-commas-in-range) | Java |
@@ -851,6 +854,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 3517 | [Smallest Palindromic Rearrangement I](./3517-smallest-palindromic-rearrangement-i) | Java |
 | 3534 | [Path Existence Queries in a Graph II](./3534-path-existence-queries-in-a-graph-ii) | Java |
 | 3536 | [Maximum Product of Two Digits](./3536-maximum-product-of-two-digits) | Java |
+| 3732 | [Maximum Product of Three Elements After One Replacement](./3732-maximum-product-of-three-elements-after-one-replacement) | Java |
 | 3867 | [Sum of GCD of Formed Pairs](./3867-sum-of-gcd-of-formed-pairs) | Java |
 
 ## Stack
