@@ -398,6 +398,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | # | Problem | Language |
 | :---: | :--- | :---: |
 | 3020 | [Find the Maximum Number of Elements in Subset](./3020-find-the-maximum-number-of-elements-in-subset) | Java |
+| 3345 | [Smallest Divisible Digit Product I](./3345-smallest-divisible-digit-product-i) | Python |
 | 3499 | [Maximize Active Section with Trade I](./3499-maximize-active-section-with-trade-i) | Java |
 | 3514 | [Number of Unique XOR Triplets II](./3514-number-of-unique-xor-triplets-ii) | Java |
 
@@ -627,6 +628,7 @@ This repository contains my solutions to LeetCode problems, categorized by **Top
 | 2413 | [Smallest Even Multiple](./2413-smallest-even-multiple) | Java |
 | 3014 | [Minimum Number of Pushes to Type Word I](./3014-minimum-number-of-pushes-to-type-word-i) | Java |
 | 3312 | [Sorted GCD Pair Queries](./3312-sorted-gcd-pair-queries) | Java |
+| 3345 | [Smallest Divisible Digit Product I](./3345-smallest-divisible-digit-product-i) | Python |
 | 3513 | [Number of Unique XOR Triplets I](./3513-number-of-unique-xor-triplets-i) | Java |
 | 3514 | [Number of Unique XOR Triplets II](./3514-number-of-unique-xor-triplets-ii) | Java |
 | 3524 | [Find X Value of Array I](./3524-find-x-value-of-array-i) | Java |
